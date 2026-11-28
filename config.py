@@ -1,0 +1,39 @@
+"""全局参数配置，回测与命令行输出共用。"""
+
+START_DATE = "2013-01-01"
+END_DATE = "2026-11-24"
+
+IN_SAMPLE_END = "2019-12-31"
+
+UNIVERSE = {
+    "sh000300": "沪深300",
+    "sh000016": "上证50",
+    "sh000905": "中证500",
+    "sz399006": "创业板指",
+}
+
+BENCHMARK = "sh000300"
+
+MA_SHORT = 30
+MA_LONG = 120
+
+MOM_SHORT = 10
+MOM_LONG = 60
+VOL_WINDOW = 20
+REGIME_MA = 120
+REBALANCE_DAYS = 5
+TOP_K = 2
+MAX_WEIGHT = 0.6
+
+COST_TIMING = 0.0003
+COST_ROTATION = 0.0005
+CASH_RATE = 0.015
+RISK_FREE = 0.015
+
+INITIAL_CAPITAL = 1.0
+
+DATA_DIR = "data/cache"
+OUTPUT_DIR = "output"
+CHART_DIR = "output/charts"
+
+METRICS_FILE = "output/metrics.json"
